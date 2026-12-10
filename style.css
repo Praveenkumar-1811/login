@@ -1,0 +1,23 @@
+div{
+    background-color: aqua;
+    height: 500px;
+    width: 500px;
+    text-align: center;
+}
+h1{
+    padding-top: 10px;
+}
+h3{
+    display:inline-block;
+}
+#praveen{
+    margin-left: 45px;
+}
+button{
+    margin-top: 10px;
+    background-color: blue;
+    color: white;
+    border-radius: 10px;
+    height: 30px;
+    width: 100px;
+}
